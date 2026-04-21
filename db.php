@@ -1,8 +1,13 @@
 <?php
+// Asegurar zona horaria consistente para el servidor
+if (!ini_get('date.timezone')) {
+    date_default_timezone_set('America/Bogota');
+}
+
 // Configuración de conexión para MySQL usando PDO
 $host = "localhost"; // HOSTNAME COMPLETO (ej. localhost o IP)
 $dbname = "formulario_db";
-$user = "admin";
+$user = "root";
 $pass = "k";
 $port = "3306";
 
